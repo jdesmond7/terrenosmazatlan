@@ -20,5 +20,5 @@ Optimized for SEO, fast loading, and mobile-friendly experience.
 
 ## 📞 Contact
 For inquiries:  
-📱 WhatsApp: [click to message](https://wa.me/5218123456789)  
-📧 Email: tu-correo@dominio.com 
+📱 WhatsApp: ver sitio  
+📧 Email: ventas@terrenosmazatlan.online 
