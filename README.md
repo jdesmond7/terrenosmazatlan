@@ -1,10 +1,10 @@
-# terrenosmazatlan.mx
+# terrenosmazatlan.online
 
 Landing page for the sale of two land lots in Mazatlán, Mexico.  
 Optimized for SEO, fast loading, and mobile-friendly experience.
 
 ## 🌐 Live site
-[https://terrenosmazatlan.mx](https://terrenosmazatlan.mx)
+[https://terrenosmazatlan.online](https://terrenosmazatlan.online)
 
 ## 📁 Built with
 - HTML5 + CSS3
